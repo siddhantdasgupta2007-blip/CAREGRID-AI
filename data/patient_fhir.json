@@ -1,0 +1,14 @@
+{
+  "resourceType": "Patient",
+  "id": "P001",
+  "name": "Synthetic Patient",
+  "gender": "male",
+  "age": 58,
+  "conditions": [
+    "diabetes"
+  ],
+  "symptoms": [
+    "chest pain",
+    "fatigue"
+  ]
+}
