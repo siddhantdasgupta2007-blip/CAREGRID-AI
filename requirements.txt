@@ -1,7 +1,7 @@
+streamlit
 fastapi
 uvicorn
 requests
 python-dotenv
-pydantic
-streamlit
 google-generativeai
+reportlab
