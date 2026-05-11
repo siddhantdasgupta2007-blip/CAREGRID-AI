@@ -417,27 +417,27 @@ if st.button("🚀 Analyze Patient"):
 
     # API CALLS
     risk = requests.post(
-        "http://127.0.0.1:8000/risk_score",
+        "https://caregrid-ai.onrender.com/risk_score",
         json=patient
     ).json()
 
     tests = requests.post(
-        "http://127.0.0.1:8000/suggest_tests",
+        "https://caregrid-ai.onrender.com/suggest_tests",
         json=patient
     ).json()
 
     care = requests.post(
-        "http://127.0.0.1:8000/care_plan",
+        "https://caregrid-ai.onrender.com/care_plan",
         json=patient
     ).json()
 
     fhir = requests.post(
-        "http://127.0.0.1:8000/generate_fhir",
+        "https://caregrid-ai.onrender.com/generate_fhir",
         json=patient
     ).json()
 
     ai = requests.post(
-        "http://127.0.0.1:8000/ai_analysis",
+        "https://caregrid-ai.onrender.com/ai_analysis",
         json=patient
     ).json()
 
