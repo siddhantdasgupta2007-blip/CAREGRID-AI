@@ -1,0 +1,27 @@
+{
+  "name": "CAREGRID AI",
+  "description": "Autonomous Multi-Agent Healthcare Coordination Platform powered by MCP, A2A & FHIR interoperability.",
+  "version": "1.0.0",
+  "type": "mcp-server",
+  "domain": "healthcare",
+  "capabilities": [
+    "risk-assessment",
+    "diagnostic-recommendation",
+    "care-coordination",
+    "fhir-resource-generation",
+    "clinical-reasoning"
+  ],
+  "protocols": [
+    "MCP",
+    "FHIR",
+    "A2A"
+  ],
+  "endpoints": {
+    "risk_score": "/risk_score",
+    "suggest_tests": "/suggest_tests",
+    "care_plan": "/care_plan",
+    "generate_fhir": "/generate_fhir",
+    "ai_analysis": "/ai_analysis"
+  },
+  "deployment_url": "https://caregrid-ai.onrender.com"
+}
