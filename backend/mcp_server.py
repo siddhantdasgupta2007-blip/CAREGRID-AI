@@ -205,7 +205,7 @@ def home():
     }
 
 
-@app.get("/mcp")
+@app.api_route("/mcp", methods=["GET", "POST"])
 def mcp():
     return {
         "name": "CAREGRID AI MCP Server",
