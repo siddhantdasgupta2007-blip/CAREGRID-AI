@@ -196,3 +196,44 @@ def ai_analysis(patient: Patient):
     return {
         "analysis": result
     }
+@app.get("/")
+def home():
+    return {
+        "message": "CAREGRID AI Backend Running"
+    }
+
+
+@app.get("/mcp")
+def mcp():
+    return {
+        "name": "CAREGRID AI MCP Server",
+        "version": "1.0",
+        "description": "Healthcare multi-agent MCP server",
+        "tools": [
+            {
+                "name": "risk_score",
+                "endpoint": "/risk_score",
+                "method": "POST"
+            },
+            {
+                "name": "suggest_tests",
+                "endpoint": "/suggest_tests",
+                "method": "POST"
+            },
+            {
+                "name": "care_plan",
+                "endpoint": "/care_plan",
+                "method": "POST"
+            },
+            {
+                "name": "generate_fhir",
+                "endpoint": "/generate_fhir",
+                "method": "POST"
+            },
+            {
+                "name": "ai_analysis",
+                "endpoint": "/ai_analysis",
+                "method": "POST"
+            }
+        ]
+    }
