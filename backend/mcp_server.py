@@ -196,6 +196,8 @@ def ai_analysis(patient: Patient):
     return {
         "analysis": result
     }
+
+
 @app.get("/")
 def home():
     return {
